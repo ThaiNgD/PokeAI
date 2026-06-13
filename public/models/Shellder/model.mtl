@@ -1,0 +1,44 @@
+newmtl Eye
+ illum 2
+ Ka 0.5607843 0.5607843 0.5607843
+ Kd 0.8 0.8 0.8
+ Ks 0.8196079 0.8392157 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Shellder_eyeCl_ctr.png
+newmtl body1
+ illum 2
+ Ka 0.5607843 0.5607843 0.5607843
+ Kd 0.8 0.8 0.8
+ Ks 0.8196079 0.8392157 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Shellder_bodyCl_ctr.png
+newmtl body2
+ illum 2
+ Ka 0.7764706 0.7764706 0.7764706
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Shellder_bodyCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+newmtl shell
+ illum 2
+ Ka 0.6705883 0.6705883 0.6705883
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Shellder_bodyCl_ctr.png

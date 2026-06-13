@@ -1,0 +1,71 @@
+newmtl Body
+ illum 2
+ Ka 0.827451 0.827451 0.827451
+ Kd 0.8 0.8 0.8
+ Ks 0.254902 0.2745098 0.5843138
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Sidon_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.827451 0.827451 0.827451
+ Kd 0.8 0.8 0.8
+ Ks 0.5490196 0.427451 0.2588235
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Sidon_bodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.7490196 0.7490196 0.7490196
+ Kd 0.8 0.8 0.8
+ Ks 0.4862745 0.05882353 0.05882353
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Sidon_bodyCl_ctr.png
+newmtl BodyD
+ illum 2
+ Ka 0.827451 0.827451 0.827451
+ Kd 0.8 0.8 0.8
+ Ks 0.3647059 0.5568628 0.6039216
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Sidon_bodyCl_ctr.png
+newmtl CircleMat
+ illum 2
+ Ka 0 0 0
+ Kd 0.8 0.8 0.8
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfSidon_circle01_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.827451 0.827451 0.827451
+ Kd 0.8 0.8 0.8
+ Ks 0.254902 0.2745098 0.5843138
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Sidon_eyeCl_ctr.png
+newmtl FlashMat
+ illum 2
+ Ka 0 0 0
+ Kd 0.8 0.8 0.8
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfSidon_flash01_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

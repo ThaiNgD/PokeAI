@@ -1,0 +1,80 @@
+newmtl BodyA
+ illum 2
+ Ka 0.7764706 0.8392157 0.8313726
+ Kd 0.8 0.8 0.8
+ Ks 0.6039216 0.4509804 0.4392157
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Pigeon_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.945098 0.945098 0.945098
+ Kd 0.8 0.8 0.8
+ Ks 0.8392157 0.8235294 0.8235294
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Pigeon_bodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.772549 0.8235294 0.8196079
+ Kd 0.8 0.8 0.8
+ Ks 0.7764706 0.5882353 0.4862745
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Pigeon_bodyCl_ctr.png
+newmtl BodyD
+ illum 2
+ Ka 0.8627451 0.8627451 0.8627451
+ Kd 0.8 0.8 0.8
+ Ks 0.8627451 0.6509804 0.5372549
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Pigeon_bodyCl_ctr.png
+newmtl EfSwirlMat
+ illum 2
+ Ka 0 0 0
+ Kd 0.8 0.8 0.8
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfPigeon_wind01_ctr.png
+newmtl EfWind00_R
+ illum 2
+ Ka 0 0 0
+ Kd 0.8 0.8 0.8
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfPigeon_wind00_ctr.png
+newmtl Efwind00_L
+ illum 2
+ Ka 0 0 0
+ Kd 0.8 0.8 0.8
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfPigeon_wind00_ctr.png
+newmtl EyeMat
+ illum 2
+ Ka 0.7764706 0.8392157 0.8313726
+ Kd 0.8 0.8 0.8
+ Ks 0.6039216 0.4509804 0.4392157
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Pigeon_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

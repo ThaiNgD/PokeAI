@@ -1,0 +1,53 @@
+newmtl Body
+ illum 2
+ Ka 0.7176471 0.7176471 0.6980392
+ Kd 0.8 0.8 0.8
+ Ks 0.5450981 0.4901961 0.1803922
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Utsudon_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.6980392 0.5490196 0.5490196
+ Kd 0.8 0.8 0.8
+ Ks 0.9215686 0.6352941 0.6117647
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Utsudon_bodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.6196079 0.5490196 0.4980392
+ Kd 0.8 0.8 0.8
+ Ks 1 0.8666667 0.7647059
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Utsudon_bodyCl_ctr.png
+newmtl BodyD
+ illum 2
+ Ka 0.5372549 0.6588235 0.5372549
+ Kd 0.8 0.8 0.8
+ Ks 0.372549 0.8039216 0.2039216
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Utsudon_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.7176471 0.7176471 0.7176471
+ Kd 0.8 0.8 0.8
+ Ks 0.6078432 0.6078432 0.6078432
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Utsudon_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

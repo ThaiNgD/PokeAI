@@ -1,0 +1,35 @@
+newmtl Body
+ illum 2
+ Ka 0.6470588 0.6470588 0.6470588
+ Kd 0.8 0.8 0.8
+ Ks 0.4784314 0.6235294 0.2313726
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Laplace_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.6470588 0.6470588 0.6470588
+ Kd 0.8 0.8 0.8
+ Ks 0.4784314 0.6235294 0.2313726
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Laplace_eyeCl_ctr.png
+newmtl Shell
+ illum 2
+ Ka 0.4666667 0.4666667 0.4666667
+ Kd 0.8 0.8 0.8
+ Ks 0.9215686 0.7019608 0.7764706
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Laplace_bodyCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

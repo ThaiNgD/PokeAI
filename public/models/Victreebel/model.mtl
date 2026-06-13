@@ -1,0 +1,62 @@
+newmtl Body
+ illum 2
+ Ka 0.6784314 0.6784314 0.6784314
+ Kd 0.8 0.8 0.8
+ Ks 0.7215686 0.6784314 0.1529412
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Utsubot_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.6980392 0.6196079 0.5764706
+ Kd 0.8 0.8 0.8
+ Ks 1 0.682353 0.6666667
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Utsubot_bodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.6196079 0.5372549 0.4980392
+ Kd 0.8 0.8 0.8
+ Ks 1 0.8078431 0.682353
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Utsubot_bodyCl_ctr.png
+newmtl BodyD
+ illum 2
+ Ka 0.5568628 0.6666667 0.5568628
+ Kd 0.8 0.8 0.8
+ Ks 0.345098 0.7215686 0.1843137
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Utsubot_bodyCl_ctr.png
+newmtl BodyE
+ illum 2
+ Ka 0.7098039 0.7098039 0.7098039
+ Kd 0.8 0.8 0.8
+ Ks 0.7058824 0.7058824 0.7058824
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Utsubot_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.6784314 0.6784314 0.6784314
+ Kd 0.8 0.8 0.8
+ Ks 0.7215686 0.6784314 0.1529412
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Utsubot_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

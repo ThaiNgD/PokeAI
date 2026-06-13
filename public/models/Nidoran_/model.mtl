@@ -1,0 +1,35 @@
+newmtl Body
+ illum 2
+ Ka 0.6784314 0.6784314 0.6784314
+ Kd 0.8 0.8 0.8
+ Ks 0.2705882 0.3098039 0.4509804
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd NidoranF_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.6784314 0.6784314 0.6784314
+ Kd 0.8 0.8 0.8
+ Ks 0.2705882 0.3098039 0.4509804
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd NidoranF_eyeCl_ctr.png
+newmtl Feeler
+ illum 2
+ Ka 0.8392157 0.8392157 0.8392157
+ Kd 0.8 0.8 0.8
+ Ks 0.3490196 0.3529412 0.372549
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd NidoranF_bodyCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

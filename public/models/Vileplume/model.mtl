@@ -1,0 +1,44 @@
+newmtl Body
+ illum 2
+ Ka 0.6235294 0.6235294 0.6235294
+ Kd 0.8 0.8 0.8
+ Ks 0.4666667 0.4666667 0.5254902
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ruffresia_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.6235294 0.6235294 0.6235294
+ Kd 0.8 0.8 0.8
+ Ks 0.4666667 0.4666667 0.5254902
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ruffresia_eyeCl_ctr.png
+newmtl Flower
+ illum 2
+ Ka 0.6235294 0.6235294 0.6235294
+ Kd 0.8 0.8 0.8
+ Ks 0.4666667 0.4666667 0.5254902
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ruffresia_bodyCl_ctr.png
+newmtl Mouth
+ illum 2
+ Ka 0.6235294 0.6235294 0.6235294
+ Kd 0.8 0.8 0.8
+ Ks 0.4666667 0.4666667 0.5254902
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ruffresia_mouthCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

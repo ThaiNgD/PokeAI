@@ -1,0 +1,70 @@
+newmtl BodyA
+ illum 2
+ Ka 0.6 0.6 0.6
+ Kd 0.8 0.8 0.8
+ Ks 0.9764706 1 0.7803922
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Strike_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.6392157 0.6392157 0.6392157
+ Kd 0.8 0.8 0.8
+ Ks 0.682353 0.6784314 0.5529412
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Strike_bodyBCl_ctr.png
+newmtl BodyB_shadow
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+newmtl BodyC
+ illum 2
+ Ka 0.8 0.8 0.8
+ Kd 0.8 0.8 0.8
+ Ks 0.7843137 0.8588235 0.9764706
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Strike_bodyCl_ctr.png
+newmtl EfWindow01
+ illum 2
+ Ka 0 0 0
+ Kd 0.8 0.8 0.8
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfStrike_wind00_ctr.png
+newmtl Efwind02
+ illum 2
+ Ka 0 0 0
+ Kd 0.8 0.8 0.8
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfStrike_wind00_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.6 0.6 0.6
+ Kd 0.8 0.8 0.8
+ Ks 0.9764706 1 0.7803922
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Strike_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

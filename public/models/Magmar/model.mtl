@@ -1,0 +1,62 @@
+newmtl BodyA
+ illum 2
+ Ka 0.7490196 0.7490196 0.7490196
+ Kd 0.8 0.8 0.8
+ Ks 0.8117647 0.6509804 0.6509804
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Boober_bodyACl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.7490196 0.7490196 0.7490196
+ Kd 0.8 0.8 0.8
+ Ks 0.8117647 0.6509804 0.6509804
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Boober_bodyBCl_ctr.png
+newmtl BodyB1
+ illum 2
+ Ka 0.827451 0.827451 0.827451
+ Kd 0.8 0.8 0.8
+ Ks 0.6509804 0.6509804 0.6509804
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Boober_bodyBCl_ctr.png
+newmtl BodyBlack
+ illum 2
+ Ka 0.4470588 0.4470588 0.4470588
+ Kd 0.8 0.8 0.8
+ Ks 0.3803922 0.4196078 0.6078432
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Boober_bodyACl_ctr.png
+newmtl BodyInc1
+ illum 2
+ Ka 0.827451 0.827451 0.827451
+ Kd 0.8 0.8 0.8
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Boober_bodyBInc_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.7490196 0.7490196 0.7490196
+ Kd 0.8 0.8 0.8
+ Ks 0.8117647 0.6509804 0.6509804
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Boober_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

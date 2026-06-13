@@ -1,0 +1,35 @@
+newmtl Body
+ illum 2
+ Ka 0.6941177 0.8039216 0.7921569
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Parasect_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.8588235 0.8588235 0.8588235
+ Kd 0.8 0.8 0.8
+ Ks 0.6078432 0.6078432 0.6078432
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Parasect_bodyCl_ctr.png
+newmtl Kinoko
+ illum 2
+ Ka 0.7921569 0.8392157 0.8392157
+ Kd 0.8 0.8 0.8
+ Ks 0.8196079 0.6470588 0.6470588
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Parasect_bodyCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

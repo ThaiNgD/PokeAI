@@ -1,0 +1,52 @@
+newmtl Body
+ illum 2
+ Ka 0.6470588 0.6 0.6
+ Kd 0.8 0.8 0.8
+ Ks 0.6431373 0.5450981 0.4039216
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Hitodeman_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.6980392 0.6980392 0.6980392
+ Kd 0.8 0.8 0.8
+ Ks 1 0.682353 0.6039216
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Hitodeman_bodyCl_ctr.png
+newmtl Eye_back
+ illum 2
+ Ka 0.1137255 0.1137255 0.1137255
+ Kd 0.3960784 0.3960784 0.3960784
+ Ks 0.8117647 0.1921569 0.1647059
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Hitodeman_bodyCl_ctr.png
+newmtl Eye_shadow
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+newmtl FeelerA
+ illum 2
+ Ka 0.7333333 0.5686275 0.1137255
+ Kd 0.9490196 0.9490196 0.9490196
+ Ks 1 1 0.627451
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Hitodeman_bodyCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

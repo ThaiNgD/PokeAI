@@ -1,0 +1,53 @@
+newmtl BodyA
+ illum 2
+ Ka 0.7098039 0.7098039 0.7098039
+ Kd 0.8 0.8 0.8
+ Ks 0.7607843 0.8 0.8431373
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Coil_bodyCl_ctr.png
+newmtl BodyA1
+ illum 2
+ Ka 0.6196079 0.6980392 0.6196079
+ Kd 0.8 0.8 0.8
+ Ks 0.6078432 1 0.7882353
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Coil_bodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.7294118 0.7294118 0.7294118
+ Kd 0.8 0.8 0.8
+ Ks 0.7607843 0.8 0.8431373
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Coil_bodyCl_ctr.png
+newmtl BodyC1
+ illum 2
+ Ka 0.6666667 0.6666667 0.6666667
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Coil_bodyCl_ctr.png
+newmtl EyeB
+ illum 2
+ Ka 0.8 0.8 0.8
+ Kd 0.8 0.8 0.8
+ Ks 0.172549 0.172549 0.172549
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Coil_bodyCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

@@ -1,0 +1,44 @@
+newmtl Body
+ illum 2
+ Ka 0.6 0.6 0.6
+ Kd 0.8 0.8 0.8
+ Ks 0.4235294 0.3882353 0.7647059
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Golbat_bodyCl_ctr.png
+newmtl Body1
+ illum 2
+ Ka 0 0 0
+ Kd 0.8 0.8 0.8
+ Ks 0.372549 0.3568628 0.509804
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Golbat_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.6 0.6 0.6
+ Kd 0.8 0.8 0.8
+ Ks 0.4235294 0.3882353 0.7647059
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Golbat_eyeCl_ctr.png
+newmtl Fang
+ illum 2
+ Ka 0.8 0.8 0.8
+ Kd 0.8 0.8 0.8
+ Ks 0.6666667 0.6666667 0.6666667
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Golbat_bodyCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

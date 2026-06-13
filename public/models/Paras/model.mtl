@@ -1,0 +1,62 @@
+newmtl Body
+ illum 2
+ Ka 0.6901961 0.8039216 0.7921569
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Paras_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.2980392 0.2980392 0.2980392
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Paras_bodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.8 0.8 0.8
+ Kd 0.8 0.8 0.8
+ Ks 0.7843137 0.7843137 0.7843137
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Paras_bodyCl_ctr.png
+newmtl BodyD
+ illum 2
+ Ka 0.9215686 0.9215686 0.9215686
+ Kd 0.8 0.8 0.8
+ Ks 0.5803922 0.7098039 0.8235294
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Paras_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.9098039 0.9098039 0.9098039
+ Kd 0.8 0.8 0.8
+ Ks 0.5803922 0.7098039 0.8235294
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Paras_bodyCl_ctr.png
+newmtl Mushroom
+ illum 2
+ Ka 0.7921569 0.8352941 0.8392157
+ Kd 0.8 0.8 0.8
+ Ks 0.8235294 0.6431373 0.6431373
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Paras_bodyCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

@@ -1,0 +1,44 @@
+newmtl Body
+ illum 2
+ Ka 0.7019608 0.7019608 0.5843138
+ Kd 0.8 0.8 0.8
+ Ks 0.7843137 0.6666667 0.4745098
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Beedle_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.9019608 0.9019608 0.9019608
+ Kd 0.8 0.8 0.8
+ Ks 0.5960785 0.6588235 0.6666667
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Beedle_bodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.8196079 0.3137255 0.4313726
+ Kd 0.8 0.8 0.8
+ Ks 0.7568628 0.627451 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Beedle_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.7019608 0.7019608 0.5843138
+ Kd 0.8 0.8 0.8
+ Ks 0.7843137 0.6666667 0.4745098
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Beedle_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

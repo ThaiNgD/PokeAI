@@ -1,0 +1,71 @@
+newmtl BodyskinA1
+ illum 2
+ Ka 0.6980392 0.6980392 0.6980392
+ Kd 0.8 0.8 0.8
+ Ks 0.6235294 0.4588235 0.1568628
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Garura_bodyCl_ctr.png
+newmtl BodyskinA2
+ illum 2
+ Ka 0.8196079 0.8196079 0.8196079
+ Kd 0.8 0.8 0.8
+ Ks 0.6078432 0.4509804 0.2235294
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Garura_bodyCl_ctr.png
+newmtl BodyskinA3
+ illum 2
+ Ka 0.6588235 0.6588235 0.6588235
+ Kd 0.8 0.8 0.8
+ Ks 0.7647059 0.5529412 0.372549
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Garura_bodyCl_ctr.png
+newmtl BodyskinB1
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Garura_bodyBCl_ctr.png
+newmtl BodyskinB2
+ illum 2
+ Ka 0.7882353 0.7882353 0.7882353
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Garura_bodyBCl_ctr.png
+newmtl EyeA
+ illum 2
+ Ka 0.6980392 0.6980392 0.6980392
+ Kd 0.8 0.8 0.8
+ Ks 0.6235294 0.4588235 0.1568628
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Garura_eyeCl_ctr.png
+newmtl Mouth
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Garura_mouthCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

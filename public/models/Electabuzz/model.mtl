@@ -1,0 +1,44 @@
+newmtl BodyA
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.5254902 0.4431373 0.3803922
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Eleboo_bodyACl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.5254902 0.4431373 0.3803922
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Eleboo_bodyBCl_ctr.png
+newmtl BodyTume
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.5254902 0.4431373 0.3803922
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Eleboo_bodyACl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.5254902 0.4431373 0.3803922
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Eleboo_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

@@ -1,0 +1,62 @@
+newmtl BodyA
+ illum 2
+ Ka 1 1 1
+ Kd 0.8 0.8 0.8
+ Ks 0.3058824 0.3843137 0.4117647
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Fushigisou_bodyACl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.6 0.4 0.4
+ Kd 0.8 0.8 0.8
+ Ks 0.8039216 0.5960785 0.5960785
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Fushigisou_bodyBCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.8 0.8 0.8
+ Kd 0.8 0.8 0.8
+ Ks 0.4039216 0.509804 0.5450981
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Fushigisou_bodyACl_ctr.png
+newmtl BodyD
+ illum 2
+ Ka 0.4470588 0.5490196 0.4470588
+ Kd 0.8 0.8 0.8
+ Ks 0.7529412 0.7411765 0.6901961
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Fushigisou_bodyBCl_ctr.png
+newmtl BodyE
+ illum 2
+ Ka 0.4392157 0.4392157 0.4392157
+ Kd 0.8 0.8 0.8
+ Ks 0.7647059 0.7647059 0.7647059
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Fushigisou_bodyBCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 1 1 1
+ Kd 0.8 0.8 0.8
+ Ks 0.3058824 0.3843137 0.4117647
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Fushigisou_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

@@ -1,0 +1,107 @@
+newmtl BaseHeadlFireMat
+ illum 2
+ Ka 0.2 0.2 0.2
+ Kd 0.4 0.4 0.4
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfFire_fire00.png
+newmtl BaseTaillFireMat
+ illum 2
+ Ka 0.2 0.2 0.2
+ Kd 0.4 0.4 0.4
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfFire_fire00.png
+newmtl BodyA
+ illum 2
+ Ka 1 1 1
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Fire_BodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.7843137 0.4862745 0.4196078
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Fire_BodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.7843137 0.4862745 0.4196078
+ Kd 0.8 0.8 0.8
+ Ks 0.4313726 0.1764706 0.1764706
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Fire_BodyCl_ctr.png
+newmtl BodyD
+ illum 2
+ Ka 0.8470588 0.8470588 0.8470588
+ Kd 0.8 0.8 0.8
+ Ks 0.1568628 0.3568628 0.6039216
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Fire_BodyCl_ctr.png
+newmtl EyeA
+ illum 2
+ Ka 1 1 1
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Fire_EyeCl_ctr.png
+newmtl EyeB
+ illum 2
+ Ka 0.7843137 0.4862745 0.4196078
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Fire_EyeCl_ctr.png
+newmtl FatherInMat
+ illum 2
+ Ka 1 0.7372549 0.4
+ Kd 0.09803922 0.09803922 0.09803922
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfFire_hair01_ctr.png
+newmtl FeatherMid
+ illum 2
+ Ka 0.2 0.2 0.2
+ Kd 1 1 1
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfFire_fire00.png
+newmtl FireEmitMat
+ illum 2
+ Ka 0 0 0
+ Kd 0.4470588 0.4470588 0.4470588
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfFire_Emit_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

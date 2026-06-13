@@ -1,0 +1,53 @@
+newmtl Body
+ illum 2
+ Ka 0.7372549 0.7372549 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.4470588 0.4392157 0.9764706
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Parshen_bodyCl_cta.png
+newmtl BodyB
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.3294118 0.3294118 0.3294118
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Parshen_bodyCl_cta.png
+newmtl Eye
+ illum 2
+ Ka 0.8784314 0.8784314 0.8784314
+ Kd 0.8 0.8 0.8
+ Ks 0.2078431 0.07843138 0.4117647
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Parshen_eyeCl_cta.png
+newmtl Face
+ illum 2
+ Ka 0.8784314 0.8784314 0.8784314
+ Kd 0.8 0.8 0.8
+ Ks 0.2078431 0.07843138 0.4117647
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Parshen_bodyCl_cta.png
+newmtl Mouth
+ illum 2
+ Ka 0.8784314 0.8784314 0.8784314
+ Kd 0.8 0.8 0.8
+ Ks 0.2078431 0.07843138 0.4117647
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Parshen_mouthCl_cta.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

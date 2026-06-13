@@ -1,0 +1,53 @@
+newmtl Body
+ illum 2
+ Ka 0.5764706 0.5764706 0.5764706
+ Kd 0.8 0.8 0.8
+ Ks 1 0.9058824 0.509804
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ebiwalar_bodyCl_ctr.png
+newmtl Clothes
+ illum 2
+ Ka 0.5686275 0.5529412 0.5372549
+ Kd 0.8 0.8 0.8
+ Ks 0.8392157 0.6117647 0.6117647
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ebiwalar_bodyCl_ctr.png
+newmtl ClothesB
+ illum 2
+ Ka 0.1686275 0.1686275 0.1686275
+ Kd 0.8 0.8 0.8
+ Ks 0.7058824 0.7058824 0.7058824
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ebiwalar_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.5764706 0.5764706 0.5764706
+ Kd 0.8 0.8 0.8
+ Ks 1 0.9058824 0.509804
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ebiwalar_eyecl_ctr.png
+newmtl Glove
+ illum 2
+ Ka 0.6392157 0.2313726 0.2313726
+ Kd 0.8 0.8 0.8
+ Ks 0.8666667 0.9176471 0.9607843
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ebiwalar_bodyCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

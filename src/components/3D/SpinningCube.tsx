@@ -2,28 +2,30 @@ import { useEffect, useRef } from "react";
 import * as THREE from "three";
 
 export const SpinningCube = () => {
-  // We use a ref to attach the Three.js canvas to a specific div in the React tree
   const mountRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (!mountRef.current) return;
+    // 1. Lưu lại tham chiếu hiện tại để đảm bảo cleanup chạy đúng
+    const currentMount = mountRef.current;
+    if (!currentMount) return;
 
-    // 1. Setup Scene, Camera, and Renderer
+    // Lấy kích thước thực tế của container thay vì window
+    const width = currentMount.clientWidth;
+    const height = currentMount.clientHeight;
+
+    // 2. Setup Scene, Camera, and Renderer
     const scene = new THREE.Scene();
-    const camera = new THREE.PerspectiveCamera(
-      75,
-      window.innerWidth / window.innerHeight,
-      0.1,
-      1000,
-    );
+    const camera = new THREE.PerspectiveCamera(75, width / height, 0.1, 1000);
+
     const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(width, height);
 
-    console.log(window);
+    // Đặt background trong suốt để nhìn thấy màu CSS #1a1a1a của thẻ div
+    renderer.setClearColor(0x000000, 0);
 
-    renderer.setSize(window.innerWidth, window.innerHeight);
-    mountRef.current.appendChild(renderer.domElement);
+    currentMount.appendChild(renderer.domElement);
 
-    // 2. Setup Geometry and Material
+    // 3. Setup Geometry and Material
     const geometry = new THREE.BoxGeometry(1, 1, 1);
     const material = new THREE.MeshBasicMaterial({ color: 0x00ff00 });
     const cube = new THREE.Mesh(geometry, material);
@@ -31,41 +33,45 @@ export const SpinningCube = () => {
     scene.add(cube);
     camera.position.z = 5;
 
-    // 3. Animation Loop
-    const animate = (time: number) => {
-      cube.rotation.x = time / 2000;
-      cube.rotation.y = time / 1000;
+    // 4. Animation Loop (Sửa lỗi NaN)
+    const animate = () => {
+      // Dùng phép cộng dồn thay vì chia time để luôn an toàn
+      cube.rotation.x += 0.01;
+      cube.rotation.y += 0.01;
       renderer.render(scene, camera);
     };
 
     renderer.setAnimationLoop(animate);
 
-    // 4. Handle Window Resize (Crucial for responsive layouts)
+    // 5. Handle Resize bám sát theo container
     const handleResize = () => {
-      camera.aspect = window.innerWidth / window.innerHeight;
+      if (!currentMount) return;
+      const newWidth = currentMount.clientWidth;
+      const newHeight = currentMount.clientHeight;
+
+      camera.aspect = newWidth / newHeight;
       camera.updateProjectionMatrix();
-      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.setSize(newWidth, newHeight);
     };
     window.addEventListener("resize", handleResize);
 
-    // 5. Cleanup Function (Prevents memory leaks when component unmounts)
+    // 6. Cleanup Function
     return () => {
       window.removeEventListener("resize", handleResize);
       renderer.setAnimationLoop(null);
 
-      // Clean up Three.js objects
+      // Dọn dẹp bộ nhớ Three.js
       geometry.dispose();
       material.dispose();
       renderer.dispose();
 
-      // Remove canvas from the DOM
-      if (mountRef.current && renderer.domElement) {
-        mountRef.current.removeChild(renderer.domElement);
+      // Xóa canvas bằng biến currentMount đã lưu thay vì mountRef.current
+      if (currentMount && renderer.domElement) {
+        currentMount.removeChild(renderer.domElement);
       }
     };
-  }, []); // Empty dependency array ensures this runs only once on mount
+  }, []);
 
-  // The container div that holds our Three.js canvas
   return (
     <div
       ref={mountRef}

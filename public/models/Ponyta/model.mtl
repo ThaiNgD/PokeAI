@@ -1,0 +1,80 @@
+newmtl BaseFireMat
+ illum 2
+ Ka 0.2 0.2 0.2
+ Kd 0.4 0.4 0.4
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfPonyta_fire00.png
+newmtl Body
+ illum 2
+ Ka 0.7019608 0.7019608 0.7019608
+ Kd 0.8 0.8 0.8
+ Ks 0.3490196 0.3215686 0.282353
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ponyta_bodyACl_ctr.png
+newmtl EmitSkinMat
+ illum 2
+ Ka 0 0 0
+ Kd 0.4470588 0.4470588 0.4470588
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfPonyta_emitEm_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.7019608 0.7019608 0.7019608
+ Kd 0.8 0.8 0.8
+ Ks 0.3490196 0.3215686 0.282353
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ponyta_eyeCl_ctr.png
+newmtl Fire_Mat
+ illum 2
+ Ka 0.2 0.2 0.2
+ Kd 0.4 0.4 0.4
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfPonyta_fire00.png
+newmtl Foot_FireMat
+ illum 2
+ Ka 0.2 0.2 0.2
+ Kd 1 1 1
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfPonyta_fire00.png
+newmtl HeadFireMat
+ illum 2
+ Ka 0.2 0.2 0.2
+ Kd 0.4 0.4 0.4
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfPonyta_fire00.png
+newmtl InHairMat
+ illum 2
+ Ka 1 0.7529412 0.4352941
+ Kd 0.09803922 0.09803922 0.09803922
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfPonyta_hair01_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

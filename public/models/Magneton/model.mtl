@@ -1,0 +1,62 @@
+newmtl BodyA
+ illum 2
+ Ka 0.6196079 0.6980392 0.6196079
+ Kd 0.8 0.8 0.8
+ Ks 0.6078432 1 0.7882353
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Rarecoil_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.7098039 0.7098039 0.7098039
+ Kd 0.8 0.8 0.8
+ Ks 0.8235294 0.8235294 0.8235294
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Rarecoil_bodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.7098039 0.7098039 0.7098039
+ Kd 0.8 0.8 0.8
+ Ks 0.7568628 0.8 0.8392157
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Rarecoil_bodyCl_ctr.png
+newmtl BodyC1
+ illum 2
+ Ka 0.7098039 0.7098039 0.7098039
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Rarecoil_bodyCl_ctr.png
+newmtl EyeC
+ illum 2
+ Ka 0.8 0.8 0.8
+ Kd 0.8 0.8 0.8
+ Ks 0.172549 0.172549 0.172549
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Rarecoil_eyeCl_ctr.png
+newmtl EyeD
+ illum 2
+ Ka 0.6196079 0.6980392 0.6196079
+ Kd 0.8 0.8 0.8
+ Ks 0.6078432 1 0.7882353
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Rarecoil_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

@@ -1,0 +1,80 @@
+newmtl BodyA
+ illum 2
+ Ka 0.6588235 0.6 0.5176471
+ Kd 0.8 0.8 0.8
+ Ks 0.9254902 0.8078431 0.6509804
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Onisuzume_bodyCl_ctr.png
+newmtl BodyA1
+ illum 2
+ Ka 0.4470588 0.4470588 0.4470588
+ Kd 0.8 0.8 0.8
+ Ks 0.9254902 0.8078431 0.7960784
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Onisuzume_bodyCl_ctr.png
+newmtl BodyA2
+ illum 2
+ Ka 0.2980392 0.2980392 0.2980392
+ Kd 0.8 0.8 0.8
+ Ks 0.7960784 0.8313726 0.9254902
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Onisuzume_bodyCl_ctr.png
+newmtl BodyA3
+ illum 2
+ Ka 0.6392157 0.5019608 0.5019608
+ Kd 0.8 0.8 0.8
+ Ks 0.8784314 0.6196079 0.6196079
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Onisuzume_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.8 0.8 0.8
+ Kd 0.8 0.8 0.8
+ Ks 0.8901961 0.7529412 0.682353
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Onisuzume_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.4470588 0.4470588 0.4470588
+ Kd 0.8 0.8 0.8
+ Ks 0.9254902 0.8078431 0.7960784
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Onisuzume_eyeCl_ctr.png
+newmtl circle01
+ illum 2
+ Ka 0 0 0
+ Kd 0.8 0.8 0.8
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd EfOnisuzume_circle01_ctr.png
+newmtl flash01
+ illum 2
+ Ka 0 0 0
+ Kd 0.8 0.8 0.8
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Efonisuzume_flash01_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

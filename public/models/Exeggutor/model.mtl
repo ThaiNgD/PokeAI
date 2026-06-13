@@ -1,0 +1,80 @@
+newmtl Body
+ illum 2
+ Ka 0.4784314 0.4784314 0.4784314
+ Kd 0.8 0.8 0.8
+ Ks 0.4117647 0.1803922 0.1098039
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Nassy_bodyCl_ctr.png
+newmtl BodyA
+ illum 2
+ Ka 0.6 0.6 0.6
+ Kd 0.8 0.8 0.8
+ Ks 0.5450981 0.4196078 0.1058824
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Nassy_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.6 0.6 0.6
+ Kd 0.8 0.8 0.8
+ Ks 0.2196078 0.4862745 0.4352941
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Nassy_bodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.6470588 0.6470588 0.6470588
+ Kd 0.8 0.8 0.8
+ Ks 0.2588235 0.3098039 0.4862745
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Nassy_bodyCl_ctr.png
+newmtl EyeA
+ illum 2
+ Ka 0.6 0.6 0.6
+ Kd 0.8 0.8 0.8
+ Ks 0.5450981 0.4196078 0.1058824
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Nassy_eyeACl_ctr.png
+newmtl EyeB
+ illum 2
+ Ka 0.6 0.6 0.6
+ Kd 0.8 0.8 0.8
+ Ks 0.5450981 0.4196078 0.1058824
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Nassy_eyeBCl_ctr.png
+newmtl EyeC
+ illum 2
+ Ka 0.6 0.6 0.6
+ Kd 0.8 0.8 0.8
+ Ks 0.5450981 0.4196078 0.1058824
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Nassy_eyeCCl_ctr.png
+newmtl Mouth
+ illum 2
+ Ka 0.6 0.6 0.6
+ Kd 0.8 0.8 0.8
+ Ks 0.5450981 0.4196078 0.1058824
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Nassy_MouthCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

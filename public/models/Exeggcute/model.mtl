@@ -1,0 +1,71 @@
+newmtl Body
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.5294118 0.5176471 0.5176471
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Tamatama_bodyCl_ctr.png
+newmtl EyeA
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.5294118 0.5176471 0.5176471
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Tamatama_eyeACl_ctr.png
+newmtl EyeB
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.5294118 0.5176471 0.5176471
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Tamatama_eyeBCl_ctr.png
+newmtl EyeC
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.5294118 0.5176471 0.5176471
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Tamatama_eyeCCl_ctr.png
+newmtl EyeD
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.5294118 0.5176471 0.5176471
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Tamatama_eyeDCl_ctr.png
+newmtl EyeE
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.5294118 0.5176471 0.5176471
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Tamatama_eyeECl_ctr.png
+newmtl EyeF
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.5294118 0.5176471 0.5176471
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Tamatama_eyeFCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

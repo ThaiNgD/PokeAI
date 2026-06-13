@@ -1,0 +1,53 @@
+newmtl Body
+ illum 2
+ Ka 0.7490196 0.7490196 0.7490196
+ Kd 0.8 0.8 0.8
+ Ks 0.5254902 0.4745098 0.4745098
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Morphon_bodyCl_ctr.png
+newmtl Body1
+ illum 2
+ Ka 0.7490196 0.7490196 0.7490196
+ Kd 0.8 0.8 0.8
+ Ks 0.5254902 0.4745098 0.4745098
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Morphon_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.7490196 0.7490196 0.7490196
+ Kd 0.8 0.8 0.8
+ Ks 0.5254902 0.4745098 0.4745098
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Morphon_bodyCl_ctr.png
+newmtl Hane
+ illum 2
+ Ka 0.7490196 0.7490196 0.7490196
+ Kd 0.8 0.8 0.8
+ Ks 0.5254902 0.4745098 0.4745098
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Morphon_bodyCl_ctr.png
+newmtl Teeth
+ illum 2
+ Ka 0.7490196 0.7490196 0.7490196
+ Kd 0.8 0.8 0.8
+ Ks 0.5254902 0.4745098 0.4745098
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Morphon_bodyCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

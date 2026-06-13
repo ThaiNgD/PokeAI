@@ -1,0 +1,53 @@
+newmtl BodyA
+ illum 2
+ Ka 0.6980392 0.6784314 0.6784314
+ Kd 0.8 0.8 0.8
+ Ks 0.5450981 0.1921569 0.1803922
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Nidoking_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.8078431 0.8078431 0.8078431
+ Kd 0.8 0.8 0.8
+ Ks 0.972549 0.972549 0.972549
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Nidoking_bodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.6470588 0.6470588 0.6470588
+ Kd 0.8 0.8 0.8
+ Ks 0.7803922 0.7803922 0.7803922
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Nidoking_bodyCl_ctr.png
+newmtl BodyD
+ illum 2
+ Ka 0.7098039 0.7098039 0.7098039
+ Kd 0.8 0.8 0.8
+ Ks 0.4117647 0.4117647 0.4117647
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Nidoking_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.6980392 0.6784314 0.6784314
+ Kd 0.8 0.8 0.8
+ Ks 0.5450981 0.1921569 0.1803922
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Nidoking_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

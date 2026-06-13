@@ -1,0 +1,44 @@
+newmtl Body
+ illum 2
+ Ka 0.6980392 0.6980392 0.6980392
+ Kd 0.8 0.8 0.8
+ Ks 0.6431373 0.427451 0.5607843
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ptera_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.7098039 0.6470588 0.6470588
+ Kd 0.8 0.8 0.8
+ Ks 0.7647059 0.4196078 0.4431373
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ptera_bodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.8 0.8 0.8
+ Kd 0.8 0.8 0.8
+ Ks 0.2980392 0.3607843 0.7215686
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ptera_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.6980392 0.6980392 0.6980392
+ Kd 0.8 0.8 0.8
+ Ks 0.6431373 0.427451 0.5607843
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Ptera_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

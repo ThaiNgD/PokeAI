@@ -1,0 +1,53 @@
+newmtl Body
+ illum 2
+ Ka 0.6196079 0.6196079 0.6196079
+ Kd 0.8 0.8 0.8
+ Ks 0.372549 0.7058824 0.5333334
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Showers_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.6588235 0.6588235 0.5568628
+ Kd 0.8 0.8 0.8
+ Ks 0.7098039 0.8627451 0.5058824
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Showers_bodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.6784314 0.6784314 0.6784314
+ Kd 0.8 0.8 0.8
+ Ks 0.5529412 0.5529412 0.5529412
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Showers_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.6196079 0.6196079 0.6196079
+ Kd 0.8 0.8 0.8
+ Ks 0.372549 0.7058824 0.5333334
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Showers_eyeCl_ctr.png
+newmtl Mouth
+ illum 2
+ Ka 0.6196079 0.6196079 0.6196079
+ Kd 0.8 0.8 0.8
+ Ks 0.372549 0.7058824 0.5333334
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Showers_mouthCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

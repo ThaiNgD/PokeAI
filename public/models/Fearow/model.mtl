@@ -1,0 +1,53 @@
+newmtl BodyA
+ illum 2
+ Ka 0.7607843 0.7882353 0.8627451
+ Kd 0.8 0.8 0.8
+ Ks 0.8235294 0.5843138 0.4196078
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Onidrill_bodyCl_ctr.png
+newmtl BodyA1
+ illum 2
+ Ka 0.7019608 0.4666667 0.4666667
+ Kd 0.8 0.8 0.8
+ Ks 1 0.7647059 0.7764706
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Onidrill_bodyCl_ctr.png
+newmtl BodyA2
+ illum 2
+ Ka 0.627451 0.627451 0.3921569
+ Kd 0.8 0.8 0.8
+ Ks 0.9019608 0.7372549 0.4196078
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Onidrill_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.7764706 0.7764706 0.7098039
+ Kd 0.8 0.8 0.8
+ Ks 1 1 1
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Onidrill_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.7607843 0.7882353 0.8627451
+ Kd 0.8 0.8 0.8
+ Ks 0.8235294 0.5843138 0.4196078
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Onidrill_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

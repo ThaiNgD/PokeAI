@@ -1,0 +1,53 @@
+newmtl Body
+ illum 2
+ Ka 0.7490196 0.7490196 0.7490196
+ Kd 0.8 0.8 0.8
+ Ks 0.3333333 0.5686275 0.4745098
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Freezer_BodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.627451 0.627451 0.5490196
+ Kd 0.8 0.8 0.8
+ Ks 0.945098 0.8509804 0.8156863
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Freezer_BodyCl_ctr.png
+newmtl BodyC
+ illum 2
+ Ka 0.8078431 0.8078431 0.8078431
+ Kd 0.8 0.8 0.8
+ Ks 0.7490196 0.7490196 0.7490196
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Freezer_BodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.7490196 0.7490196 0.7490196
+ Kd 0.8 0.8 0.8
+ Ks 0.3333333 0.5686275 0.4745098
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Freezer_EyeCl_ctr.png
+newmtl Feeler
+ illum 2
+ Ka 0.4862745 0.4862745 0.4862745
+ Kd 0.8 0.8 0.8
+ Ks 0.5803922 0.7215686 0.8235294
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Freezer_BodyCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

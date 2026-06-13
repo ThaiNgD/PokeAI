@@ -1,0 +1,35 @@
+newmtl Body
+ illum 2
+ Ka 1 1 1
+ Kd 0.8 0.8 0.8
+ Ks 0.172549 0.3529412 0.1843137
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Caterpie_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 1 1 1
+ Kd 0.8 0.8 0.8
+ Ks 0.3529412 0.2588235 0.1490196
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Caterpie_bodyCl_ctr.png
+newmtl Feeler
+ illum 2
+ Ka 1 1 1
+ Kd 0.8 0.8 0.8
+ Ks 1 0.6901961 0.682353
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Caterpie_bodyCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

@@ -1,0 +1,53 @@
+newmtl BodyA
+ illum 2
+ Ka 0.7098039 0.7098039 0.7098039
+ Kd 0.8 0.8 0.8
+ Ks 0.1921569 0.282353 0.5843138
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Kameil_bodyCl_ctr.png
+newmtl BodyB
+ illum 2
+ Ka 0.7098039 0.7098039 0.627451
+ Kd 0.8 0.8 0.8
+ Ks 0.9607843 0.9137255 0.3176471
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Kameil_bodyCl_ctr.png
+newmtl BodyB1
+ illum 2
+ Ka 0.7764706 0.7764706 0.7764706
+ Kd 0.8 0.8 0.8
+ Ks 0.3137255 0.3294118 0.3882353
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Kameil_bodyCl_ctr.png
+newmtl BodyB2
+ illum 2
+ Ka 0.627451 0.627451 0.627451
+ Kd 0.8 0.8 0.8
+ Ks 0.9764706 0.3058824 0.3176471
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Kameil_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.7098039 0.7098039 0.7098039
+ Kd 0.8 0.8 0.8
+ Ks 0.1921569 0.282353 0.5843138
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Kameil_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0

@@ -1,0 +1,35 @@
+newmtl Beak1
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.4117647 0.4509804 0.5843138
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Golduck_bodyCl_ctr.png
+newmtl Body
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.4117647 0.4509804 0.5843138
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Golduck_bodyCl_ctr.png
+newmtl Eye
+ illum 2
+ Ka 0.7568628 0.7568628 0.7568628
+ Kd 0.8 0.8 0.8
+ Ks 0.4117647 0.4509804 0.5843138
+ Ns 20
+ d 1
+ Tr 0
+ map_Kd Golduck_eyeCl_ctr.png
+newmtl shadow_w
+ illum 2
+ Ka 0 0 0
+ Kd 0 0 0
+ Ks 0 0 0
+ Ns 20
+ d 1
+ Tr 0
